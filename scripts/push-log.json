@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-11-29T17:17:34.453Z",
+  "updatedAt": "2026-11-29T23:29:05.279Z",
   "urlCount": 7,
   "urls": [
     "https://www.ddddnet.cn/blog/",
     "https://www.ddddnet.cn/sitemap.xml",
-    "https://www.ddddnet.cn/blog/posts/temu-pricing-strategies-profit-calculation-1795863924271.html",
     "https://www.ddddnet.cn/blog/posts/temu-selezione-prodotto-trucchi-e-metodi-per-gioielli-piu-venduti.html",
     "https://www.ddddnet.cn/blog/posts/batch-image-resize-tools-methods-1795913713139.html",
     "https://www.ddddnet.cn/blog/posts/temu-cross-border-selling-aicreativedescriptionbatchgeneration.html",
-    "https://www.ddddnet.cn/blog/posts/temu-pricing-strategy-profit-calculation-1795972651423.html"
+    "https://www.ddddnet.cn/blog/posts/temu-pricing-strategy-profit-calculation-1795972651423.html",
+    "https://www.ddddnet.cn/blog/posts/glm-model-cross-border-ecommerce-applications.html"
   ],
   "results": {
     "indexnow": {
@@ -24,8 +24,9 @@
     },
     "baidu": {
       "success": false,
-      "error": 400,
-      "message": "over quota"
+      "skipped": true,
+      "reason": "24h 降频跳过",
+      "lastPushedAt": "2026-11-29T17:17:34.453Z"
     }
   }
 }

@@ -15635,7 +15635,21 @@
         "利润计算",
         "半托管"
       ]
+    },
+    {
+      "slug": "glm-model-cross-border-ecommerce-applications",
+      "title": "GLM大模型在跨境电商中的应用：提升运营效率的新利器",
+      "description": "随着跨境电商市场的竞争日益激烈，卖家们不断寻找提高运营效率和降低成本的方法。本文将探讨GLM大模型如何助力跨境电商，通过具体的实操步骤和实际案例分析，展示其带来的显著效果。",
+      "category": "AI工具",
+      "date": "2026-11-29",
+      "keywords": [
+        "GLM模型",
+        "跨境电商",
+        "AI应用",
+        "Temu",
+        "叮当跨境ERP"
+      ]
     }
   ],
-  "count": 1047
+  "count": 1048
 }
