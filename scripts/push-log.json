@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-12-04T15:30:59.666Z",
+  "updatedAt": "2026-12-04T22:52:44.991Z",
   "urlCount": 7,
   "urls": [
     "https://www.ddddnet.cn/blog/",
     "https://www.ddddnet.cn/sitemap.xml",
-    "https://www.ddddnet.cn/blog/posts/deepseek-models-in-ecommerce-operation.html",
     "https://www.ddddnet.cn/blog/posts/pod-copyright-risk-avoidance-guide-1796192263965.html",
     "https://www.ddddnet.cn/blog/posts/mainstream-ai-model-comparison-and-selection-1796286382159.html",
     "https://www.ddddnet.cn/blog/posts/pod-on-demand-printing-business-model-analysis.html",
-    "https://www.ddddnet.cn/blog/posts/temu-semi-managed-seller-how-to-increase-onboarding-efficiency.html"
+    "https://www.ddddnet.cn/blog/posts/temu-semi-managed-seller-how-to-increase-onboarding-efficiency.html",
+    "https://www.ddddnet.cn/blog/posts/cross-border-retail-return-handling-after-sales-optimization-temu-semi-managed-sellers-guide.html"
   ],
   "results": {
     "indexnow": {
@@ -24,8 +24,9 @@
     },
     "baidu": {
       "success": false,
-      "error": 400,
-      "message": "over quota"
+      "skipped": true,
+      "reason": "24h 降频跳过",
+      "lastPushedAt": "2026-12-04T15:30:59.666Z"
     }
   }
 }
