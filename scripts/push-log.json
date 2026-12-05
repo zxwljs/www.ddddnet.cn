@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-12-05T12:54:34.979Z",
+  "updatedAt": "2026-12-05T21:01:28.423Z",
   "urlCount": 7,
   "urls": [
     "https://www.ddddnet.cn/blog/",
     "https://www.ddddnet.cn/sitemap.xml",
-    "https://www.ddddnet.cn/blog/posts/pod-on-demand-printing-business-model-analysis.html",
     "https://www.ddddnet.cn/blog/posts/temu-semi-managed-seller-how-to-increase-onboarding-efficiency.html",
     "https://www.ddddnet.cn/blog/posts/cross-border-retail-return-handling-after-sales-optimization-temu-semi-managed-sellers-guide.html",
     "https://www.ddddnet.cn/blog/posts/ecommerce-scene-photo-shoot-and-post-processing-guide-1796443087150.html",
-    "https://www.ddddnet.cn/blog/posts/kimi-large-model-practical-application-in-cross-border-ecommerce-enhancing-efficiency-optimizing-operation.html"
+    "https://www.ddddnet.cn/blog/posts/kimi-large-model-practical-application-in-cross-border-ecommerce-enhancing-efficiency-optimizing-operation.html",
+    "https://www.ddddnet.cn/blog/posts/cross-border-infringement-types-and-cases-1796504485292.html"
   ],
   "results": {
     "indexnow": {
@@ -24,9 +24,8 @@
     },
     "baidu": {
       "success": false,
-      "skipped": true,
-      "reason": "24h 降频跳过",
-      "lastPushedAt": "2026-12-04T15:30:59.666Z"
+      "error": 400,
+      "message": "over quota"
     }
   }
 }
