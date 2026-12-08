@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-12-08T00:10:33.106Z",
+  "updatedAt": "2026-12-08T11:28:35.415Z",
   "urlCount": 7,
   "urls": [
     "https://www.ddddnet.cn/blog/",
     "https://www.ddddnet.cn/sitemap.xml",
-    "https://www.ddddnet.cn/blog/posts/temu-semi-managed-vs-full-managed-mode-deep-comparison.html",
     "https://www.ddddnet.cn/blog/posts/ai-generated-product-titles-best-practices-1796585945360.html",
     "https://www.ddddnet.cn/blog/posts/glm-model-cross-border-ecommerce-application-1796607343981.html",
     "https://www.ddddnet.cn/blog/posts/temu-after-sales-service-and-rating-maintenance-guide.html",
-    "https://www.ddddnet.cn/blog/posts/batch-image-resize-tools-methods-1796688631388.html"
+    "https://www.ddddnet.cn/blog/posts/batch-image-resize-tools-methods-1796688631388.html",
+    "https://www.ddddnet.cn/blog/posts/temu-half-erp-guide-and-tricks.html"
   ],
   "results": {
     "indexnow": {
@@ -24,9 +24,8 @@
     },
     "baidu": {
       "success": false,
-      "skipped": true,
-      "reason": "24h 降频跳过",
-      "lastPushedAt": "2026-12-07T01:35:47.363Z"
+      "error": 400,
+      "message": "over quota"
     }
   }
 }
