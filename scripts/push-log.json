@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-12-11T04:02:53.716Z",
+  "updatedAt": "2026-12-11T21:33:40.779Z",
   "urlCount": 7,
   "urls": [
     "https://www.ddddnet.cn/blog/",
     "https://www.ddddnet.cn/sitemap.xml",
-    "https://www.ddddnet.cn/blog/posts/choose-correct-product-image-template-category.html",
     "https://www.ddddnet.cn/blog/posts/ecommerce-white-background-image-creation-guidelines-tools-1796800749053.html",
     "https://www.ddddnet.cn/blog/posts/temu-batch-processing-and-optimizing-product-images-guide.html",
     "https://www.ddddnet.cn/blog/posts/cross-border-seller-secret-weapons-efficient-rival-analysis.html",
-    "https://www.ddddnet.cn/blog/posts/ai-infringement-detection-cross-border-ecommerce.html"
+    "https://www.ddddnet.cn/blog/posts/ai-infringement-detection-cross-border-ecommerce.html",
+    "https://www.ddddnet.cn/blog/posts/batch-image-size-changer-tools-methods-1797024820049.html"
   ],
   "results": {
     "indexnow": {
@@ -24,8 +24,9 @@
     },
     "baidu": {
       "success": false,
-      "error": 400,
-      "message": "over quota"
+      "skipped": true,
+      "reason": "24h 降频跳过",
+      "lastPushedAt": "2026-12-11T04:02:53.716Z"
     }
   }
 }
