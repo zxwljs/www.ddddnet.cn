@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-12-17T15:29:25.412Z",
+  "updatedAt": "2026-12-17T20:07:47.837Z",
   "urlCount": 7,
   "urls": [
     "https://www.ddddnet.cn/blog/",
     "https://www.ddddnet.cn/sitemap.xml",
-    "https://www.ddddnet.cn/blog/posts/ai-generated-product-titles-best-practices-1797425911096.html",
     "https://www.ddddnet.cn/blog/posts/ai-suite-tool-design-efficiency-1797456643670.html",
     "https://www.ddddnet.cn/blog/posts/temu-product-main-image-design-guidelines-and-tips-1797472709600.html",
     "https://www.ddddnet.cn/blog/posts/temu-cross-border-return-processing-and-after-sale-optimization.html",
-    "https://www.ddddnet.cn/blog/posts/cross-border-return-handling-and-after-sales-optimization-1797521356097.html"
+    "https://www.ddddnet.cn/blog/posts/cross-border-return-handling-and-after-sales-optimization-1797521356097.html",
+    "https://www.ddddnet.cn/blog/posts/temu-infringement-detection-methods-and-self-inspection-process-1797538066931.html"
   ],
   "results": {
     "indexnow": {
@@ -24,8 +24,9 @@
     },
     "baidu": {
       "success": false,
-      "error": 400,
-      "message": "over quota"
+      "skipped": true,
+      "reason": "24h 降频跳过",
+      "lastPushedAt": "2026-12-17T15:29:25.412Z"
     }
   }
 }
