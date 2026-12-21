@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-12-21T16:27:04.898Z",
+  "updatedAt": "2026-12-21T23:22:00.479Z",
   "urlCount": 7,
   "urls": [
     "https://www.ddddnet.cn/blog/",
     "https://www.ddddnet.cn/sitemap.xml",
-    "https://www.ddddnet.cn/blog/posts/temu-semi-logistics-shipping-tips.html",
     "https://www.ddddnet.cn/blog/posts/temu-template-batch-product-images-1797804040120.html",
     "https://www.ddddnet.cn/blog/posts/temu-half-cross-border-seller-guide-to-increase-product-upload-speed-with-batch-image-tools.html",
     "https://www.ddddnet.cn/blog/posts/batch-image-suite-tools-comparison.html",
-    "https://www.ddddnet.cn/blog/posts/pod-infringement-defense-system-1797870423619.html"
+    "https://www.ddddnet.cn/blog/posts/pod-infringement-defense-system-1797870423619.html",
+    "https://www.ddddnet.cn/blog/posts/cross-border-logistics-digital-upgrade-temu-semi-trusted-sellers-guide.html"
   ],
   "results": {
     "indexnow": {
@@ -24,9 +24,8 @@
     },
     "baidu": {
       "success": false,
-      "skipped": true,
-      "reason": "24h 降频跳过",
-      "lastPushedAt": "2026-12-20T22:00:42.745Z"
+      "error": 400,
+      "message": "over quota"
     }
   }
 }
