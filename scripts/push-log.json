@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-12-20T22:00:42.745Z",
+  "updatedAt": "2026-12-21T00:59:00.906Z",
   "urlCount": 7,
   "urls": [
     "https://www.ddddnet.cn/blog/",
     "https://www.ddddnet.cn/sitemap.xml",
-    "https://www.ddddnet.cn/blog/posts/temu-half-fulfillment-after-sales-and-rating-maintenance-practical-tips-tools-recommendation.html",
     "https://www.ddddnet.cn/blog/posts/glm-model-cross-border-trade-practical-application-1797751278333.html",
     "https://www.ddddnet.cn/blog/posts/temu-semi-trusted-logistics-shipping-tips-1797774964080.html",
     "https://www.ddddnet.cn/blog/posts/temu-semi-logistics-shipping-tips.html",
-    "https://www.ddddnet.cn/blog/posts/temu-template-batch-product-images-1797804040120.html"
+    "https://www.ddddnet.cn/blog/posts/temu-template-batch-product-images-1797804040120.html",
+    "https://www.ddddnet.cn/blog/posts/temu-half-cross-border-seller-guide-to-increase-product-upload-speed-with-batch-image-tools.html"
   ],
   "results": {
     "indexnow": {
@@ -24,8 +24,9 @@
     },
     "baidu": {
       "success": false,
-      "error": 400,
-      "message": "over quota"
+      "skipped": true,
+      "reason": "24h 降频跳过",
+      "lastPushedAt": "2026-12-20T22:00:42.745Z"
     }
   }
 }
