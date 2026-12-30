@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-12-30T00:00:14.897Z",
+  "updatedAt": "2026-12-30T05:26:33.427Z",
   "urlCount": 7,
   "urls": [
     "https://www.ddddnet.cn/blog/",
     "https://www.ddddnet.cn/sitemap.xml",
-    "https://www.ddddnet.cn/blog/posts/temu-semi-managed-model-mainstream-1798487440854.html",
     "https://www.ddddnet.cn/blog/posts/temu-new-products-getting-traffic-fast.html",
     "https://www.ddddnet.cn/blog/posts/cross-border-ecommerce-automation-tools-trends-1798539254623.html",
     "https://www.ddddnet.cn/blog/posts/cross-border-payment-receiving-solution-for-temu-semi-trusted-sellers.html",
-    "https://www.ddddnet.cn/blog/posts/mainstream-ai-models-comparison-selection-temu-semi-managed-seller-guide.html"
+    "https://www.ddddnet.cn/blog/posts/mainstream-ai-models-comparison-selection-temu-semi-managed-seller-guide.html",
+    "https://www.ddddnet.cn/blog/posts/pod-on-demand-business-model-analysis-temu-sellers-must-read.html"
   ],
   "results": {
     "indexnow": {
@@ -24,8 +24,9 @@
     },
     "baidu": {
       "success": false,
-      "error": 400,
-      "message": "over quota"
+      "skipped": true,
+      "reason": "24h 降频跳过",
+      "lastPushedAt": "2026-12-30T00:00:14.897Z"
     }
   }
 }
