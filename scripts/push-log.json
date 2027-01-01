@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-12-31T22:25:23.750Z",
+  "updatedAt": "2027-01-01T03:24:46.117Z",
   "urlCount": 7,
   "urls": [
     "https://www.ddddnet.cn/blog/",
     "https://www.ddddnet.cn/sitemap.xml",
-    "https://www.ddddnet.cn/blog/posts/glm-models-in-ecommerce-applications.html",
     "https://www.ddddnet.cn/blog/posts/article-1798680356036.html",
     "https://www.ddddnet.cn/blog/posts/temu-activity-registration-promotion-preparation-guide-1798706811299.html",
     "https://www.ddddnet.cn/blog/posts/ecommerce-scene-photo-shoot-and-post-processing-tips-1798735993774.html",
-    "https://www.ddddnet.cn/blog/posts/how-to-use-ai-to-optimize-product-page-copywriting.html"
+    "https://www.ddddnet.cn/blog/posts/how-to-use-ai-to-optimize-product-page-copywriting.html",
+    "https://www.ddddnet.cn/blog/posts/temu-semi-managed-seller-how-to-improve-onboarding-efficiency.html"
   ],
   "results": {
     "indexnow": {
@@ -24,9 +24,8 @@
     },
     "baidu": {
       "success": false,
-      "skipped": true,
-      "reason": "24h 降频跳过",
-      "lastPushedAt": "2026-12-31T01:25:58.797Z"
+      "error": 400,
+      "message": "over quota"
     }
   }
 }
