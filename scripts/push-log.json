@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2027-01-02T07:32:00.132Z",
+  "updatedAt": "2027-01-02T14:56:49.798Z",
   "urlCount": 7,
   "urls": [
     "https://www.ddddnet.cn/blog/",
     "https://www.ddddnet.cn/sitemap.xml",
-    "https://www.ddddnet.cn/blog/posts/temu-semi-managed-seller-how-to-improve-onboarding-efficiency.html",
     "https://www.ddddnet.cn/blog/posts/temu-half-warehousing-logistics-shipping-precautions-1798804697448.html",
     "https://www.ddddnet.cn/blog/posts/temu-semi-managed-onboarding-process-for-new-sellers-1798831576449.html",
     "https://www.ddddnet.cn/blog/posts/temu-half-trusted-replenishment-and-inventory-management-tips.html",
-    "https://www.ddddnet.cn/blog/posts/temu-selective-skills-and-bestseller-discovery-methods.html"
+    "https://www.ddddnet.cn/blog/posts/temu-selective-skills-and-bestseller-discovery-methods.html",
+    "https://www.ddddnet.cn/blog/posts/temu-semi-trusted-cross-border-seller-must-watch-how-to-export-and-zip-pack-product-images.html"
   ],
   "results": {
     "indexnow": {
@@ -24,8 +24,9 @@
     },
     "baidu": {
       "success": false,
-      "error": 400,
-      "message": "over quota"
+      "skipped": true,
+      "reason": "24h 降频跳过",
+      "lastPushedAt": "2027-01-02T07:32:00.132Z"
     }
   }
 }
